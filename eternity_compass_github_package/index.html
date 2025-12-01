@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ETERNITY COMPASS — Shareable Package</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin: 24px; color: #1b1b1b; background: #fbfbfb; }
+    header { display:flex; gap:20px; align-items:center; }
+    .logo { width:140px; height:140px; border-radius:18px; background:linear-gradient(135deg,#F7E7C4,#FAD7A0); display:flex; align-items:center; justify-content:center; box-shadow: 0 6px 20px rgba(0,0,0,0.08);}
+    h1 { margin:0; font-size:28px; }
+    .section { background:white; border-radius:12px; padding:18px; margin-top:18px; box-shadow:0 6px 18px rgba(18,18,18,0.04); }
+    pre { background:#f6f6f6; padding:12px; border-radius:8px; overflow:auto; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:12px; }
+    a.button { text-decoration:none; padding:10px 14px; border-radius:10px; border:1px solid #e6e6e6; background:white; color:#1b1b1b; font-weight:600; }
+    footer { margin-top:24px; font-size:13px; color:#666; }
+    .demo { margin-top:12px; }
+    .download-link { word-break:break-all; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo" aria-hidden="true">
+      <!-- inline compass & bible simplified icon -->
+      <svg width="88" height="88" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Eternity Compass logo">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F7E7C4"/><stop offset="100%" stop-color="#FAD7A0"/></linearGradient></defs>
+        <circle cx="600" cy="420" r="340" fill="url(#g)" opacity="0.95" />
+        <g transform="translate(300,560)">
+          <path d="M0 0 L600 0 L600 -160 L0 -80 Z" fill="#FFFFFF" stroke="#B38600" stroke-width="8"/>
+          <path d="M0 0 L600 0 L600 160 L0 80 Z" fill="#FFFFFF" stroke="#B38600" stroke-width="8" transform="translate(0,-240)"/>
+          <line x1="300" y1="-120" x2="300" y2="120" stroke="#B38600" stroke-width="6"/>
+        </g>
+        <g transform="translate(600,420)">
+          <circle r="160" fill="none" stroke="#7A4B00" stroke-width="6" opacity="0.9"/>
+          <polygon points="0,-120 20,0 -8,0" fill="#B33A00" transform="rotate(-18)"/>
+          <polygon points="0,120 -20,0 8,0" fill="#004F6B" transform="rotate(-18)"/>
+          <circle r="18" fill="#7A4B00"/>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <h1>ETERNITY COMPASS</h1>
+      <div style="color:#666; margin-top:6px">A contemplative GPT for Biblical meditation, theology, and daily-life application.</div>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2>What’s included</h2>
+    <ul>
+      <li>Downloadable HTML share page (this file)</li>
+      <li>SVG logo: <code>eternity_compass_logo.svg</code></li>
+      <li>JSON spec for Custom GPT upload: <code>eternity_compass.json</code></li>
+      <li>Sample conversation demo embedded below</li>
+    </ul>
+
+    <div class="actions">
+      <a class="button" href="./eternity_compass_logo.svg" download>Download SVG Logo</a>
+      <a class="button" href="./eternity_compass.json" download>Download JSON Spec</a>
+      <a class="button" href="./eternity_compass.html" download>Download HTML File</a>
+    </div>
+  </section>
+
+  <section class="section demo">
+    <h2>Sample Conversation Demo</h2>
+    <div>
+      <strong>User:</strong> “Help me meditate on Philippians 4:6-7.”<br/><br/>
+      <strong>ETERNITY COMPASS:</strong>
+      <ol>
+        <li><strong>Passage Summary</strong> — Don’t be anxious; present requests to God in prayer, and His peace will guard your heart.</li>
+        <li><strong>Context</strong> — Written by Paul to a church where anxiety and divisions existed; fits a larger teaching on contentment and trust.</li>
+        <li><strong>Theological Insight</strong> — God’s peace (eirene) is not merely absence of trouble but a guarding presence; thanksgiving shapes prayer.</li>
+        <li><strong>Meditation Prompts</strong> — What specific worry can I hand to God now? How might gratitude change my view of this worry?</li>
+        <li><strong>Application</strong> — Tonight, write one worry on a notecard and pray, then place it somewhere visible as an act of handing it to God.</li>
+        <li><strong>Prayer (optional)</strong> — A short, scripture-grounded prayer trusting God’s peace.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Quick Install & Hosting Options</h2>
+    <ol>
+      <li><strong>Local:</strong> Save the three files and open <code>eternity_compass.html</code> in any browser.</li>
+      <li><strong>GitHub Pages:</strong> Create a repository, add these files to the root, and enable GitHub Pages from the repository settings.</li>
+      <li><strong>Netlify / Vercel / Surge:</strong> Drag-and-drop the files into their deploy UI for an instant public URL.</li>
+    </ol>
+    <p style="color:#a33"><strong>Note:</strong> I can't publish to an external host for you, but these options take 2–5 minutes and produce a public shareable link.</p>
+  </section>
+
+  <section class="section">
+    <h2>SVG & JSON preview</h2>
+    <h3>SVG (logo)</h3>
+    <pre><code id="svg-preview">&lt;svg ... &gt; (saved to eternity_compass_logo.svg)</code></pre>
+    <h3>JSON (custom GPT spec)</h3>
+    <pre><code id="json-preview">{ "name": "ETERNITY COMPASS", "description": "A contemplative guide for Biblical meditation..." }</code></pre>
+  </section>
+
+  <footer>
+    Created with care. For step-by-step hosting help, or if you'd like me to prepare a zipped package ready to upload to a static-host provider, tell me which provider you'd like to use (GitHub, Netlify, Vercel) and I’ll prepare the deploy-ready package.
+  </footer>
+
+  <script>
+    // populate previews with actual content fetched from the site files when running locally
+    (async function(){
+      try {
+        const svgResp = await fetch('./eternity_compass_logo.svg');
+        if(svgResp.ok) {
+          const s = await svgResp.text();
+          document.getElementById('svg-preview').textContent = s;
+        }
+        const jsonResp = await fetch('./eternity_compass.json');
+        if(jsonResp.ok) {
+          const j = await jsonResp.text();
+          document.getElementById('json-preview').textContent = j;
+        }
+      } catch(e){/* ignore when running from file:// */ }
+    })();
+  </script>
+</body>
+</html>
